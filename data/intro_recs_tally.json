@@ -86,7 +86,7 @@
       "source": "substack",
       "author": "Kei Kreutler",
       "label": "ESSAY",
-      "count": 21,
+      "count": 22,
       "last_seen": "2026-11-28",
       "is_fallback": false
     },
@@ -626,7 +626,7 @@
       "source": "substack",
       "author": "Spencer Nitkey",
       "label": "ESSAY",
-      "count": 3,
+      "count": 4,
       "last_seen": "2026-11-28",
       "is_fallback": false
     },
@@ -786,8 +786,8 @@
       "source": "symposium",
       "author": "Krishnakumar Gurumurthy",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 1,
-      "last_seen": "2026-10-06",
+      "count": 3,
+      "last_seen": "2026-11-28",
       "is_fallback": false
     },
     "https://www.youtube.com/watch?v=KcICTT2GJY0": {
@@ -836,8 +836,8 @@
       "source": "symposium",
       "author": "Aneesh Sathe",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 4,
-      "last_seen": "2026-11-05",
+      "count": 5,
+      "last_seen": "2026-11-28",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-25": {
@@ -1086,8 +1086,8 @@
       "source": "youtube",
       "author": "Qiufan Chen",
       "label": "VIDEO",
-      "count": 2,
-      "last_seen": "2026-11-12",
+      "count": 3,
+      "last_seen": "2026-11-28",
       "is_fallback": false
     },
     "https://protocol-institute.org/research-groups/protfisig/2026-02-12-narrative-rapidity-in-protocol-fiction": {
@@ -1289,6 +1289,16 @@
       "count": 1,
       "last_seen": "2026-11-28",
       "is_fallback": false
+    },
+    "socks-studio.com/2019/03/03/spatializing-knowledge-giulio-camillos-theatre-of-memory-1519-1544/": {
+      "title": "Spatializing Knowledge: Giulio Camillo's Theatre of Memory (1519-1544)",
+      "url": "socks-studio.com/2019/03/03/spatializing-knowledge-giulio-camillos-theatre-of-memory-1519-1544/",
+      "source": "bibliography",
+      "author": "Fabrizi, Mariabruna",
+      "label": "REFERENCE",
+      "count": 1,
+      "last_seen": "2026-11-28",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1317,8 +1327,8 @@
       "name": "👾-protocol-fiction",
       "display": "#👾-protocol-fiction",
       "sig_display": "ProtFiSIG",
-      "count": 8,
-      "last_seen": "2026-09-27"
+      "count": 9,
+      "last_seen": "2026-11-28"
     },
     "1327337414175490160": {
       "name": "🎩-formal-protocol-theory",
@@ -1331,8 +1341,8 @@
       "name": "🚜-protocols-for-business",
       "display": "#🚜-protocols-for-business",
       "sig_display": "SIGPfB",
-      "count": 32,
-      "last_seen": "2026-11-23"
+      "count": 33,
+      "last_seen": "2026-11-28"
     },
     "1508175637020676259": {
       "name": "🦾-distributed-robotics",
