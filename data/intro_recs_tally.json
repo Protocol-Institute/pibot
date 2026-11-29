@@ -96,8 +96,8 @@
       "source": "substack",
       "author": "Timber Stinson-Schroff",
       "label": "ESSAY",
-      "count": 21,
-      "last_seen": "2026-11-17",
+      "count": 22,
+      "last_seen": "2026-11-29",
       "is_fallback": false
     },
     "https://files.protocolized.io/FERNANDEZ-Flow-speculative-brochure.pdf": {
@@ -476,8 +476,8 @@
       "source": "substack",
       "author": "Sachin",
       "label": "ESSAY",
-      "count": 1,
-      "last_seen": "2026-08-06",
+      "count": 2,
+      "last_seen": "2026-11-29",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/the-entropic-gate-part-ii": {
@@ -706,8 +706,8 @@
       "source": "symposium",
       "author": "Rafael Fernández",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 3,
-      "last_seen": "2026-10-30",
+      "count": 4,
+      "last_seen": "2026-11-29",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-73": {
@@ -1299,6 +1299,16 @@
       "count": 1,
       "last_seen": "2026-11-28",
       "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=YUNhWqMbNAk": {
+      "title": "Salon II: ARC Regenerative Communities - 2024 Protocol Symposium",
+      "url": "https://www.youtube.com/watch?v=YUNhWqMbNAk",
+      "source": "youtube",
+      "author": "Kaliya Young",
+      "label": "VIDEO",
+      "count": 1,
+      "last_seen": "2026-11-29",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1434,6 +1444,13 @@
       "sig_display": "",
       "count": 1,
       "last_seen": "2026-11-20"
+    },
+    "1388223455404625951": {
+      "name": "pi-leadership",
+      "display": "#pi-leadership",
+      "sig_display": "",
+      "count": 1,
+      "last_seen": "2026-11-29"
     }
   }
 }
