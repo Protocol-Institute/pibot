@@ -1339,6 +1339,36 @@
       "count": 1,
       "last_seen": "2026-11-30",
       "is_fallback": false
+    },
+    "https://files.protocolized.io/Capital-Enclosure-for-Software-Commons-Trent-Van-Epps.pdf": {
+      "title": "Capital Enclosure for Software Commons",
+      "url": "https://files.protocolized.io/Capital-Enclosure-for-Software-Commons-Trent-Van-Epps.pdf",
+      "source": "pdf",
+      "author": "Trent Van Epps",
+      "label": "PAPER",
+      "count": 1,
+      "last_seen": "2026-11-30",
+      "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=vv3VfrEJ_yw&t=1183s": {
+      "title": "Group Brains: Minds Made of People",
+      "url": "https://www.youtube.com/watch?v=vv3VfrEJ_yw&t=1183s",
+      "source": "symposium",
+      "author": "Kaliya Young",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2026-11-30",
+      "is_fallback": false
+    },
+    "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-74": {
+      "title": "The Political Economy of Protocols",
+      "url": "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-74",
+      "source": "symposium",
+      "author": "trent van epps",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2026-11-30",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1430,8 +1460,8 @@
       "name": "🎪intelligence-media",
       "display": "#🎪intelligence-media",
       "sig_display": "",
-      "count": 8,
-      "last_seen": "2026-11-28"
+      "count": 9,
+      "last_seen": "2026-11-30"
     },
     "1506119475517325424": {
       "name": "new-nature",
