@@ -26,8 +26,8 @@
       "source": "substack",
       "author": "TΞRM1NΞX",
       "label": "FICTION",
-      "count": 6,
-      "last_seen": "2026-10-19",
+      "count": 7,
+      "last_seen": "2026-11-30",
       "is_fallback": false
     },
     "https://www.youtube.com/watch?v=UAtt1F7fMLE": {
@@ -86,8 +86,8 @@
       "source": "substack",
       "author": "Kei Kreutler",
       "label": "ESSAY",
-      "count": 22,
-      "last_seen": "2026-11-28",
+      "count": 23,
+      "last_seen": "2026-11-30",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute": {
@@ -1309,6 +1309,26 @@
       "count": 1,
       "last_seen": "2026-11-29",
       "is_fallback": false
+    },
+    "summerofprotocols.com/research/module-three/safe-new-world": {
+      "title": "2084 -- Safe New World: Designing Ubiquitous Interactions",
+      "url": "summerofprotocols.com/research/module-three/safe-new-world",
+      "source": "bibliography",
+      "author": "Julian Frommel",
+      "label": "REFERENCE",
+      "count": 1,
+      "last_seen": "2026-11-30",
+      "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=lQrETS1JnAw": {
+      "title": "AI as the Anti-product – Guest Talk with Peter Wang",
+      "url": "https://www.youtube.com/watch?v=lQrETS1JnAw",
+      "source": "youtube",
+      "author": "Peter Wang",
+      "label": "VIDEO",
+      "count": 1,
+      "last_seen": "2026-11-30",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1365,8 +1385,8 @@
       "name": "🤔-idle-protocol-musings",
       "display": "#🤔-idle-protocol-musings",
       "sig_display": "",
-      "count": 4,
-      "last_seen": "2026-11-02"
+      "count": 5,
+      "last_seen": "2026-11-30"
     },
     "1379992696114122832": {
       "name": "🕸️-memory-research-group",
