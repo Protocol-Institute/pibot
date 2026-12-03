@@ -106,8 +106,8 @@
       "source": "pdf",
       "author": "Rafael Fernández",
       "label": "PAPER",
-      "count": 5,
-      "last_seen": "2026-11-02",
+      "count": 6,
+      "last_seen": "2026-12-03",
       "is_fallback": false
     },
     "summer of protocols": {
@@ -706,8 +706,8 @@
       "source": "symposium",
       "author": "Rafael Fernández",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 4,
-      "last_seen": "2026-11-29",
+      "count": 5,
+      "last_seen": "2026-12-03",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-73": {
@@ -1409,6 +1409,36 @@
       "count": 1,
       "last_seen": "2026-12-03",
       "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=Z4Sy9OZjuOQ": {
+      "title": "Guest Talk with Daniel Bashir | A Survey of AI for the Protocol-Minded",
+      "url": "https://www.youtube.com/watch?v=Z4Sy9OZjuOQ",
+      "source": "youtube",
+      "author": "Daniel Bashir",
+      "label": "TALK",
+      "count": 1,
+      "last_seen": "2026-12-03",
+      "is_fallback": false
+    },
+    "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-99": {
+      "title": "Protocols for Co-Cognition: The New Nature of Collaboration in the AI Era",
+      "url": "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-99",
+      "source": "symposium",
+      "author": "Robert Peake",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2026-12-03",
+      "is_fallback": false
+    },
+    "https://protocolized.summerofprotocols.com/p/generative-ai-in-cultural-projects": {
+      "title": "Generative AI in Cultural Projects Urgently Requires Protocols",
+      "url": "https://protocolized.summerofprotocols.com/p/generative-ai-in-cultural-projects",
+      "source": "substack",
+      "author": "Nicolás Madoery",
+      "label": "ESSAY",
+      "count": 1,
+      "last_seen": "2026-12-03",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1551,6 +1581,20 @@
       "sig_display": "",
       "count": 1,
       "last_seen": "2026-11-29"
+    },
+    "1550224813665034341": {
+      "name": "workshop-robotics-🤖-🏭",
+      "display": "#workshop-robotics-🤖-🏭",
+      "sig_display": "",
+      "count": 1,
+      "last_seen": "2026-12-03"
+    },
+    "1551573935450103878": {
+      "name": "workshop-hackathon",
+      "display": "#workshop-hackathon",
+      "sig_display": "",
+      "count": 1,
+      "last_seen": "2026-12-03"
     }
   }
 }
