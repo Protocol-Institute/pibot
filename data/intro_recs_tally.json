@@ -276,8 +276,8 @@
       "source": "substack",
       "author": "Timber Stinson-Schroff",
       "label": "ESSAY",
-      "count": 4,
-      "last_seen": "2026-12-08",
+      "count": 5,
+      "last_seen": "2026-12-10",
       "is_fallback": false
     },
     "https://summerofprotocols.com/research/reader": {
@@ -706,8 +706,8 @@
       "source": "symposium",
       "author": "Rafael Fernández",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 5,
-      "last_seen": "2026-12-03",
+      "count": 6,
+      "last_seen": "2026-12-10",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-73": {
@@ -1446,8 +1446,8 @@
       "source": "sig",
       "author": "sachbenny",
       "label": "SIGPfB",
-      "count": 1,
-      "last_seen": "2026-12-08",
+      "count": 2,
+      "last_seen": "2026-12-10",
       "is_fallback": false
     },
     "https://www.youtube.com/watch?v=n_geUireI5o": {
@@ -1615,6 +1615,13 @@
       "sig_display": "",
       "count": 1,
       "last_seen": "2026-12-03"
+    },
+    "1579009098236829776": {
+      "name": "crow",
+      "display": "#crow",
+      "sig_display": "",
+      "count": 1,
+      "last_seen": "2026-12-10"
     }
   }
 }
