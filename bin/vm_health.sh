@@ -10,7 +10,7 @@
 # scoped GitHub PATs near their expiry.
 
 VM=c3po-vm.exe.xyz
-PAT_EXPIRY=2026-12-08     # the VM's fine-grained PATs (CLAUDE.md security notice); update on rotation
+PAT_EXPIRY=2027-12-12     # the VM's fine-grained PATs (CLAUDE.md security notice); update on rotation
 PAT_WARN_DAYS=30
 
 out=$(ssh -o ConnectTimeout=20 "$VM" 'bash -s' <<'REMOTE'

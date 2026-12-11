@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -69,20 +70,35 @@ Respond with only the JSON object."""
 
 
 def fetch_all_posts_api():
-    posts, offset = [], 0
+    """All posts, newest first. Substack moved this endpoint from offset to cursor
+    paging around 2026-10-31: `offset` is now a 400, and the body is
+    {"posts": [...], "nextCursor": ...}. An unfamiliar shape raises, never truncates."""
+    posts, cursor = [], None
     while True:
-        url = f"{BASE_URL}/api/v1/posts?limit=50&offset={offset}"
+        params = {"limit": 50}
+        if cursor:
+            params["cursor"] = cursor
+        url = f"{BASE_URL}/api/v1/posts?{urllib.parse.urlencode(params)}"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=20) as r:
-            batch = json.loads(r.read())
-        if not batch:
-            break
-        posts.extend(batch)
-        if len(batch) < 50:
-            break
-        offset += 50
+            page = json.loads(r.read())
+        posts.extend(page["posts"])
+        next_cursor = page.get("nextCursor")
+        if not next_cursor:
+            return posts
+        if next_cursor == cursor or not page["posts"]:
+            raise RuntimeError(f"Substack paging stalled after {len(posts)} posts")
+        cursor = next_cursor
         time.sleep(0.4)
-    return posts
+
+
+def check_not_truncated(posts: list[dict]):
+    """Refuse a listing much shorter than the last one. On 2026-10-31 the API silently
+    returned one page (48 of 140 newsletters) and the run was green."""
+    known = len(json.loads(API_METADATA_PATH.read_text())) if API_METADATA_PATH.exists() else 0
+    if len(posts) < 0.9 * known:
+        sys.exit(f"Substack returned {len(posts)} posts but {known} are known — "
+                 "refusing to sync a truncated listing.")
 
 
 def fetch_post_body(slug: str) -> str:
@@ -238,12 +254,23 @@ def upsert_collection_card(coll_slug, coll, api_by_slug, enriched, vc, index):
     }], namespace=NAMESPACE)
 
 
+def sync_entry(post: dict) -> dict:
+    return {"updated_at": post.get("updated_at"),
+            "wordcount": post.get("wordcount"),
+            "postTags": [t["slug"] for t in post.get("postTags", [])]}
+
+
 def load_last_sync() -> dict:
-    """Load slug → {updated_at, postTags} from registry."""
+    """Load slug → {updated_at, wordcount, postTags} from registry.
+
+    api_metadata.json fills in slugs the registry lacks, so a registry that lost
+    entries (2026-10-31 truncation) does not make old posts look new."""
+    known = {}
+    if API_METADATA_PATH.exists():
+        known = {p["slug"]: sync_entry(p) for p in json.loads(API_METADATA_PATH.read_text())}
     if REGISTRY_PATH.exists():
-        reg = json.loads(REGISTRY_PATH.read_text())
-        return reg.get("last_sync", {})
-    return {}
+        known.update(json.loads(REGISTRY_PATH.read_text()).get("last_sync", {}))
+    return known
 
 
 def save_last_sync(sync_map: dict):
@@ -302,6 +329,7 @@ def main():
 
     print("Fetching Protocolized API...")
     raw_posts = fetch_all_posts_api()
+    check_not_truncated(raw_posts)
     current = {p["slug"]: p for p in raw_posts if p.get("type") == "newsletter"}
     print(f"  {len(current)} newsletter posts in API")
 
@@ -343,9 +371,7 @@ def main():
     if not new_slugs and not edited_slugs and not tag_changed_slugs:
         print("Nothing to sync.")
         # Still update last_sync with fresh updated_at values
-        new_sync = {slug: {"updated_at": p.get("updated_at"),
-                            "postTags": [t["slug"] for t in p.get("postTags", [])]}
-                    for slug, p in current.items()}
+        new_sync = {slug: sync_entry(p) for slug, p in current.items()}
         save_last_sync(new_sync)
         return
 
@@ -470,10 +496,7 @@ def main():
     slimmed = [slim_api_post(p) for p in raw_posts]
     API_METADATA_PATH.write_text(json.dumps(slimmed, indent=2, ensure_ascii=False))
 
-    new_sync = {slug: {"updated_at": p.get("updated_at"),
-                        "wordcount": p.get("wordcount"),
-                        "postTags": [t["slug"] for t in p.get("postTags", [])]}
-                for slug, p in current.items()}
+    new_sync = {slug: sync_entry(p) for slug, p in current.items()}
     save_last_sync(new_sync)
 
     print(f"\nSync complete. Total vectors upserted: {total_upserted}")

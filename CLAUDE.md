@@ -21,7 +21,7 @@ RAG research assistant for the Protocol Institute corpus. Renamed **PIBot** on 2
 > **Still open:** (1) both services still run as `exedev` with passwordless sudo, so the
 > new token is readable by the Discord bot — phase 2 of the runbook splits them into
 > non-sudo service users; (2) the two scoped PATs above were exposed in session 53's
-> transcript — rotate at their 2026-12-08 expiry (VGR, session 57). `GH_PAT` turned out to
+> transcript — **closed 2026-12-10**: both expired 2026-12-08 and were replaced (new expiry 2027-12-12). `GH_PAT` turned out to
 > be the laptop's own `gh` CLI login (`gho_`), not a classic PAT: its plaintext copy was
 > removed from `../.env.keys` (session 57); dropping its `delete_repo` scope is tracked in `Code/devops/status.md`.
 >
