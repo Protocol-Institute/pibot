@@ -17,7 +17,6 @@
  *   VOYAGE_API_KEY, PINECONE_API_KEY, PINECONE_C3PO_HOST, ANTHROPIC_API_KEY, ADMIN_KEY
  *
  * Optional secrets / env vars:
- *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
  *   BREAKER_THRESHOLD_USD  (default 4.00)
  *   DAY_LIMIT_USD          (default 30.00)
  *   MAX_ANSWER_TOKENS      (default 1200)
@@ -185,18 +184,12 @@ async function trackRequest(env, usage, model = CLAUDE_MODEL) {
         reason: `daily cost $${dayCost.toFixed(2)} exceeded $${dayLimitUsd.toFixed(2)}`,
         since: new Date().toISOString(),
       }), { expirationTtl: secLeft });
-      await sendTelegram(env,
-        `<b>PIBOT DAILY LIMIT HIT</b>\nSpend: $${dayCost.toFixed(2)} / $${dayLimitUsd.toFixed(2)}\nSleeping until midnight PT.`
-      );
     } else if (hourCost >= breakerUsd) {
       await env.RATE_LIMIT.put("circuit", JSON.stringify({
         sleeping: true, type: "hourly",
         reason: `hourly cost $${hourCost.toFixed(2)} exceeded $${breakerUsd.toFixed(2)}`,
         since: new Date().toISOString(),
       }), { expirationTtl: 7 * 24 * 3600 });
-      await sendTelegram(env,
-        `<b>PIBOT CIRCUIT BREAKER</b>\nHourly spend: $${hourCost.toFixed(2)} / $${breakerUsd.toFixed(2)}\nAuto-resets next hour.`
-      );
     }
   }
 }
@@ -207,17 +200,6 @@ function secondsUntilMidnightPT() {
   midnight.setUTCHours(8, 0, 0, 0);
   if (midnight <= now) midnight.setUTCDate(midnight.getUTCDate() + 1);
   return Math.max(60, Math.ceil((midnight - now) / 1000));
-}
-
-async function sendTelegram(env, html) {
-  if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_CHAT_ID) return;
-  try {
-    await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text: html, parse_mode: "HTML" }),
-    });
-  } catch (e) { console.error("Telegram:", e); }
 }
 
 async function trackSessionStart(env) {
@@ -5042,22 +5024,8 @@ export default {
         const breakerUsd = parseFloat(env.BREAKER_THRESHOLD_USD || "4.00");
         if (calcTotalCost({ ...{ reqs: 0, in_tok: 0, out_tok: 0, cache_create_tok: 0, cache_read_tok: 0 }, ...curStats }) < breakerUsd) {
           await env.RATE_LIMIT.delete("circuit");
-          await sendTelegram(env, `<b>PIBot awake</b> — circuit auto-reset at start of new hour`);
         }
       }
-    }
-
-    // Daily summary at midnight PT (8 AM UTC)
-    if (now.getUTCHours() === 8) {
-      const yesterday = new Date(Date.now() - 8 * 3600 * 1000 - 86400000).toISOString().slice(0, 10);
-      const d = await env.RATE_LIMIT.get("stats:day:" + yesterday, "json");
-      const od = { reqs: 0, in_tok: 0, cache_create_tok: 0, cache_read_tok: 0, out_tok: 0, ...(d || {}) };
-      await sendTelegram(env,
-        `<b>PIBot daily report</b> (${yesterday} PT)\n` +
-        `Queries: ${od.reqs} · $${calcTotalCost(od).toFixed(3)}\n` +
-        `Tokens: ${(od.in_tok||0).toLocaleString()} in / ${(od.out_tok||0).toLocaleString()} out\n` +
-        `Cache: ${(od.cache_read_tok||0).toLocaleString()} read / ${(od.cache_create_tok||0).toLocaleString()} write`
-      );
     }
   },
 };

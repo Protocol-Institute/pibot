@@ -26,6 +26,8 @@ ritual baselining, other bots' playbook adoption) live in `Code/devops/status.md
 10. **VM hardening phases 2-3** (`plans/vm-credential-hardening.md`): run daemon and bot as non-sudo service users so the bot cannot read the GitHub token; then standing assertions.
 11. **Website interface refactor** (`plans/website-interface.md`, approved): c3po writes JSON only; `generate_sig_pages.py`/`update_sig_pages.py` still write HTML.
 
+14. **Email alerts, eventually** (VGR 2026-12-10): modelled on the bdfx project. Until then GitHub failure emails are the alert channel (`watchdog.yml`, `sync-substack.yml`). Telegram is dropped: its code is removed from the Worker (it never had credentials); ignore the Telegram hook mentioned in older plans.
+
 **Verify next session**
 13. The VM's YouTube sync should have retitled the three late-recording pages on protocolized.io (*Attention as Natural Law*, *Artisanal Bots with Protocolized RAG*, *Reality and Realism in Generation*) after pulling `a5bc7c19`. Check `git log origin/main` in protocolized-website for an "Auto: resource enrichment sync" commit touching them, and the live pages. If not, read the daemon journal for `sync_youtube_resources`.
 
