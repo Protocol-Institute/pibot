@@ -1755,5 +1755,31 @@
       "Sachin Benny",
       "Matthew McDowell-Sweet"
     ]
+  },
+  "signal-failure": {
+    "summary": "Las Vegas's autonomous shuttle collision with a human driver reveals how traffic systems depend on shared protocols and implicit communication that self-driving vehicles cannot match. The incident exposes the gap between formalized traffic rules and the adaptive, social coordination that human drivers use to navigate unpredictable situations.",
+    "categories": [
+      "protocol-watching",
+      "technology-ai",
+      "protocol-theory"
+    ],
+    "primary_author": "Jason Collins",
+    "all_authors": [
+      "Jason Collins"
+    ]
+  },
+  "introducing-the-blygger-protocol": {
+    "summary": "Protocolized announces the release of Blygger, their first self-built protocol, an AI-native decentralized social publishing system that combines RSS and Webmentions to create a conversation medium blending blogs, microblogs, wikis, and versioned notebooks. The protocol emphasizes user sovereignty through self-hosted domains, open-source architecture, and AI integration at all levels, with a hackathon launching November 20 to expand the ecosystem of clients and tools.",
+    "categories": [
+      "announcement",
+      "protocol-theory",
+      "technology-ai"
+    ],
+    "primary_author": "Venkatesh Rao",
+    "all_authors": [
+      "Venkatesh Rao",
+      "Aneesh Sathe",
+      "Kyle Mathews"
+    ]
   }
 }

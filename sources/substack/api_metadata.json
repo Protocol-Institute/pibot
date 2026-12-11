@@ -1,5 +1,75 @@
 [
   {
+    "id": 225533143,
+    "slug": "signal-failure",
+    "title": "Signal Failure",
+    "subtitle": "The day Las Vegas’s driverless shuttle collided with a human driver",
+    "post_date": "2026-11-18T17:30:05.250Z",
+    "updated_at": "2026-11-18T17:30:58.911Z",
+    "type": "newsletter",
+    "wordcount": 2174,
+    "section_id": 333110,
+    "section_name": "Articles",
+    "postTags": [],
+    "publishedBylines": [
+      {
+        "id": 39931612,
+        "name": "Jason Collins",
+        "handle": "jasoncollins462592",
+        "bio": "Jason Collins is a freelance writer and editor with a background in magazine writing. His work spans science fiction, essays, blogs, and features, bringing curiosity, sharp editing, and a storyteller's mind to every piece."
+      },
+      {
+        "id": 309790256,
+        "name": "Protocolized",
+        "handle": "protocolizedmagazine",
+        "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
+      }
+    ],
+    "reaction_count": 4,
+    "restacks": 1,
+    "comment_count": 0,
+    "previous_post_slug": "introducing-the-blygger-protocol",
+    "next_post_slug": null
+  },
+  {
+    "id": 223956353,
+    "slug": "introducing-the-blygger-protocol",
+    "title": "Introducing the Blygger Protocol",
+    "subtitle": "Blygger hackathon kicks off Nov 20",
+    "post_date": "2026-11-13T22:35:39.623Z",
+    "updated_at": "2026-11-13T22:37:51.387Z",
+    "type": "newsletter",
+    "wordcount": 1110,
+    "section_id": 333110,
+    "section_name": "Articles",
+    "postTags": [],
+    "publishedBylines": [
+      {
+        "id": 2264734,
+        "name": "Venkatesh Rao",
+        "handle": "contraptions",
+        "bio": "Delving. Writing the Contraptions newsletter. Contributor to Protocolized Previously: ribbonfarm.com More: venkateshrao.com"
+      },
+      {
+        "id": 96803705,
+        "name": "Aneesh Sathe",
+        "handle": "aneeshsathe",
+        "bio": "At the intersection of biology and AI. Not active here, see website and RSS feeds for latest. "
+      },
+      {
+        "id": 541741,
+        "name": "Kyle Mathews",
+        "handle": "kylemathews",
+        "bio": "Tech entrepreneur hanging out in Silicon Valley. Founder @gatsbyjs. Married to @shannonb_ux."
+      }
+    ],
+    "reaction_count": 35,
+    "restacks": 12,
+    "comment_count": 4,
+    "previous_post_slug": "protocols-for-business-2026-review",
+    "next_post_slug": "signal-failure"
+  },
+  {
     "id": 222780688,
     "slug": "protocols-for-business-2026-review",
     "title": "Protocols for Business 2026 Review: The Year of the Agent",
@@ -43,11 +113,11 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 0,
-    "restacks": 0,
-    "comment_count": 0,
+    "reaction_count": 5,
+    "restacks": 3,
+    "comment_count": 2,
     "previous_post_slug": "haikus-to-fly-by",
-    "next_post_slug": null
+    "next_post_slug": "introducing-the-blygger-protocol"
   },
   {
     "id": 222274688,
@@ -69,7 +139,7 @@
         "bio": "Delving. Writing the Contraptions newsletter. Contributor to Protocolized Previously: ribbonfarm.com More: venkateshrao.com"
       }
     ],
-    "reaction_count": 8,
+    "reaction_count": 9,
     "restacks": 2,
     "comment_count": 0,
     "previous_post_slug": "methods-madness-monsters-and-magic",
@@ -139,7 +209,7 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 3,
+    "reaction_count": 4,
     "restacks": 1,
     "comment_count": 0,
     "previous_post_slug": "the-dismantling",
@@ -295,7 +365,7 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 8,
+    "reaction_count": 9,
     "restacks": 6,
     "comment_count": 0,
     "previous_post_slug": "trust-by-protocol",
@@ -455,7 +525,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -964,6 +1034,12 @@
         "name": "Protocolized",
         "handle": "protocolizedmagazine",
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
+      },
+      {
+        "id": 978637,
+        "name": "mtraven",
+        "handle": "mtraven23",
+        "bio": "metacognitive engineering for a brighter tomorrow. http://www.hyperphor.com/ammdi/"
       }
     ],
     "reaction_count": 11,
@@ -1009,7 +1085,7 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 15,
+    "reaction_count": 16,
     "restacks": 5,
     "comment_count": 0,
     "previous_post_slug": "inventing-new-nature",
@@ -1138,7 +1214,7 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 48,
+    "reaction_count": 49,
     "restacks": 13,
     "comment_count": 5,
     "previous_post_slug": "introducing-the-protocol-institute",
@@ -1221,7 +1297,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       }
     ],
@@ -1268,7 +1344,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -2002,7 +2078,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -2175,7 +2251,7 @@
       }
     ],
     "reaction_count": 9,
-    "restacks": 3,
+    "restacks": 4,
     "comment_count": 0,
     "previous_post_slug": "theorizing-protocolization-i-new",
     "next_post_slug": "the-color-of-safety"
@@ -2282,7 +2358,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -2531,7 +2607,7 @@
         "id": 2554207,
         "name": "Cory Levinson",
         "handle": "corlock",
-        "bio": "Software consultant and aspiring biogeochemist working in the carbon removal industry. Linked data, p2p systems, semantic web... all with an eye towards supporting open-system pathways for CDR. Currently studying soils @ UC Davis, SBG Grad Group."
+        "bio": "Software engineer & soil biogeochemist working on all sorts of things data x climate / tech lead @ oaedata.org / PhD student @ UC Davis soils grad group"
       },
       {
         "id": 309790256,
@@ -2616,7 +2692,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -3351,7 +3427,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -3531,7 +3607,7 @@
         "id": 7593902,
         "name": "George P. Burdell",
         "handle": "irreverentadverbs",
-        "bio": "procrastination incarnate"
+        "bio": "THWg"
       },
       {
         "id": 309790256,
@@ -3832,7 +3908,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -4323,7 +4399,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -4429,7 +4505,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       }
     ],
@@ -5579,7 +5655,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -5692,9 +5768,9 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 4,
+    "reaction_count": 5,
     "restacks": 1,
-    "comment_count": 0,
+    "comment_count": 1,
     "previous_post_slug": "noise-ordinance",
     "next_post_slug": "fine-print"
   },
@@ -6089,7 +6165,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -6485,7 +6561,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -7177,7 +7253,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       }
     ],
@@ -7489,7 +7565,7 @@
       {
         "id": 17195021,
         "name": "Timber",
-        "handle": "timberstinsonschroff",
+        "handle": "timberstinson",
         "bio": "knuckledragger"
       },
       {
@@ -7592,7 +7668,7 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 97,
+    "reaction_count": 98,
     "restacks": 34,
     "comment_count": 6,
     "previous_post_slug": null,
