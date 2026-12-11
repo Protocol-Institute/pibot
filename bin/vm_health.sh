@@ -7,7 +7,7 @@
 # Checks: services active; daemon/bot code newer than the running process (needs a restart);
 # ~/c3po dirty / unpushed / diverged; failed daemon steps and push/PR errors in the last 24 h;
 # last cycle completion; ~/website dirt that is not explained by the open auto-PR; disk > 80%;
-# scoped GitHub PATs near their expiry.
+# scoped GitHub PATs near their expiry; the Substack sync and Watchdog GitHub Actions (last run not green, or stale).
 
 VM=c3po-vm.exe.xyz
 PAT_EXPIRY=2027-12-12     # the VM's fine-grained PATs (CLAUDE.md security notice); update on rotation
@@ -35,7 +35,7 @@ done
 log=$(sudo journalctl -u c3po-daemon --since "24 hours ago" --no-pager 2>/dev/null)
 fails=$(echo "$log" | grep -E "✗ .* (failed|timed out|error)" | sed -E 's/.*✗ //' | sort | uniq -c | sort -rn | head -5)
 [ -n "$fails" ] && p "daemon step failures (24h): $(echo "$fails" | awk '{$1=$1; print}' | tr '\n' ';')"
-errs=$(echo "$log" | grep -E "push failed|PR flow failed|still dirty|crashed|aborting" | tail -3 | sed -E 's/^.*(INFO|WARNING|ERROR) *//')
+errs=$(echo "$log" | grep -E "push failed|autocommit failed|PR flow failed|still dirty|crashed|aborting" | tail -3 | sed -E 's/^.*(INFO|WARNING|ERROR) *//')
 [ -n "$errs" ] && p "daemon errors (24h): $(echo "$errs" | tr '\n' ';')"
 last=$(echo "$log" | grep "Sync cycle .* complete" | tail -1)
 if [ -z "$last" ]; then p "no completed daemon cycle in the last 24h"
@@ -77,6 +77,16 @@ if [ "${nd:-0}" -gt 0 ]; then
     info="website clone dirt = open auto-PR $pr, awaiting review"
   fi
 fi
+
+# GitHub Actions: last finished run of each must be green and under 2 days old.
+for wf in sync-substack.yml watchdog.yml; do
+  run=$(gh run list --repo Protocol-Institute/pibot --workflow "$wf" --status completed --limit 1 \
+          --json conclusion,createdAt -q '.[0] | "\(.conclusion) \(.createdAt)"' 2>/dev/null)
+  if [ -z "$run" ]; then problems+=$'\n'"!! $wf: no completed run found"; continue; fi
+  [ "${run%% *}" = success ] || problems+=$'\n'"!! $wf: last run ${run%% *} (${run#* })"
+  age=$(( ( $(date -u +%s) - $(date -j -u -f %FT%TZ "${run#* }" +%s) ) / 3600 ))
+  [ "$age" -gt 48 ] && problems+=$'\n'"!! $wf: last run was ${age}h ago — schedule disabled?"
+done
 
 days=$(( ( $(date -j -f %F "$PAT_EXPIRY" +%s) - $(date +%s) ) / 86400 ))
 [ "$days" -le "$PAT_WARN_DAYS" ] && problems+=$'\n'"!! VM GitHub PATs expire $PAT_EXPIRY ($days days) — rotate (CLAUDE.md security notice)"

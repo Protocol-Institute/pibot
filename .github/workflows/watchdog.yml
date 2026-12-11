@@ -1,0 +1,28 @@
+# Goes red, so GitHub emails, when the VM daemon stops landing commits on main.
+# The daemon commits state about every 35 minutes, so hours of silence means it is
+# down or cannot push (2026-12-08: an expired PAT stranded 97 commits for 2.5 days).
+# sync-substack.yml needs no check here: its own failure is already a red run.
+name: Watchdog
+
+on:
+  schedule:
+    - cron: '30 15 * * *'   # 15:30 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  daemon-alive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300
+      - name: A [daemon] commit landed in the last 12 hours
+        run: |
+          last=$(git log -1 --format=%ct --fixed-strings --grep='[daemon]')
+          [ -n "$last" ] || { echo "::error::no [daemon] commit in the last 300"; exit 1; }
+          hours=$(( ( $(date +%s) - last ) / 3600 ))
+          echo "last daemon commit: ${hours}h ago"
+          [ "$hours" -lt 12 ] || { echo "::error::c3po-vm has pushed nothing for ${hours}h: run bin/vm_health.sh"; exit 1; }
