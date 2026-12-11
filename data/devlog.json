@@ -363,6 +363,46 @@
           "html": "Of 24 planning documents, 18 had status lines that no longer matched the code. Two said \"nothing built\" about systems that shipped weeks ago. Each now carries a dated state line, a new <code>plans/README.md</code> sorts them into active, approved, backlog and done, and the open work scattered across eight session entries became one list at the top of <code>status.md</code>."
         }
       ]
+    },
+    {
+      "id": 63,
+      "sort_key": 63.0,
+      "label": "Session 63",
+      "title": "Five Weeks of Quiet Failure",
+      "date": "2026-12-10",
+      "time_pt": "19:35 - 20:25",
+      "tracks": [
+        "corpus-ingestion",
+        "operations"
+      ],
+      "costs_usd": {},
+      "vector_counts": {
+        "total": 40696,
+        "substack": 1313
+      },
+      "deployed": false,
+      "items": [
+        {
+          "title": "How the magazine sync stopped",
+          "html": "The daily sync of Protocolized magazine posts had been broken since the start of November. Substack changed how its API pages through posts. For two days the change was invisible: the API returned one page, the sync saw 48 newsletters instead of 140, found nothing new among them, and reported success. After that it rejected the old request outright and every run failed. The sync now follows the new paging and refuses any listing much shorter than the last one."
+        },
+        {
+          "title": "The second trap",
+          "html": "Those two green runs had also overwritten the sync's own record of what it had already ingested, dropping 92 posts. With only the paging fixed, all 92 would have looked new and been enriched again. The sync now fills gaps in that record from its saved post metadata. The real backlog was two posts, and both are in."
+        },
+        {
+          "title": "Three tokens, one expiry date",
+          "html": "Two days before the session, the three GitHub tokens the project runs on expired together. Ingestion on the VM carried on, but 97 commits piled up there with no way out. All three were replaced, each tested for what it can and cannot reach before it was installed, and the backlog was pushed."
+        },
+        {
+          "title": "Making failure visible",
+          "html": "Nothing in the session checks looked at the magazine sync, and the bot's Telegram alerts turned out never to have been configured. A new daily GitHub Action fails if the VM goes 12 hours without landing a commit, and the VM health check now reports a failed or stale sync. The Telegram code is gone."
+        },
+        {
+          "title": "Disagreements, in full",
+          "html": "Meeting pages cut the \"Questions & Disagreements\" section at 400 characters and ran its bullets together. New pages show it as a proper list."
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # PIBot — Status Log (internal name: c3po)
 
-## Open items (current — consolidated 2026-10-19, session 62)
+## Open items (current — consolidated 2026-10-19, session 62; updated session 63)
 
 The single list of open work. Older entries' **Open** / **Open TODOs** lists are history and are
 superseded by this one; update this section, not those. Code-wide items (keys, PATs, `gh` scopes,
@@ -12,7 +12,6 @@ ritual baselining, other bots' playbook adoption) live in `Code/devops/status.md
 2. **SIG → Research Groups wording sweep** (user-visible only; plumbing keeps `sig`): Worker persona/UI/status pages/both MCP tool descriptions (~60 strings, incl. `worker.js` corpus-map line still pointing at `/sigs/`), page-generator names, bot copy, new meeting-summary headers. VGR: rename the Discord category; decide on the SIG-bearing acronyms (SIGFPT, SIGPfB, SIGPSY, ProtFiSIG). Same Worker deploy can fix the How It Works link to the old `Protocol-Institute/c3po` repo name.
 
 **Symposium archive**
-3. VGR: merge website **#20** and apply migration **057** to remote D1. (protocolized-website #10 merged 2026-10-20; held YouTube metadata pushed `1cef9d12`.)
 4. Ruthvik (*Continuity Infrastructure*) and Yatu & Norm (*A Solar-Relative Time Protocol*) recordings await YouTube captions: re-run `sync_symposium_videos.py` → `archive_symposium.py --website ../website` → protocolized `sync-symposium-archive.py` (Ruthvik's recording takes over the `continuity-infrastructure` slides page), then revise their retrospective stubs.
 5. VGR: withdraw or keep 4 decks gone from the Drive (William George; Kaliya Young *Protocol Weave* and *Architecting the Group Brain*; yakrobot, Anuraj/Rafa). Published copies are kept until then.
 6. Fournier's deck still not received (his recording page has no slides). *Making Monsters* has no slides on .org: the combined Nitkey/Benny deck attaches to one talk only (`also_slugs` not kept in the deck state). Deck labels are filename-derived ("Slides AyseD").
@@ -28,13 +27,27 @@ ritual baselining, other bots' playbook adoption) live in `Code/devops/status.md
 
 14. **Email alerts, eventually** (VGR 2026-12-10): modelled on the bdfx project. Until then GitHub failure emails are the alert channel (`watchdog.yml`, `sync-substack.yml`). Telegram is dropped: its code is removed from the Worker (it never had credentials); ignore the Telegram hook mentioned in older plans.
 
+15. **VGR: merge protocolized-website #12** (Substack paging fix for a one-time script).
+16. **Python check** (devops carry-over in `CLAUDE.md`): the venv points at Homebrew's `python@3.14`; decide whether to move it to `~/.local/venvs/`, and fix this project's Python section, which still names `/opt/homebrew/bin/python3` as 3.14.
+
 **Verify next session**
-13. The VM's YouTube sync should have retitled the three late-recording pages on protocolized.io (*Attention as Natural Law*, *Artisanal Bots with Protocolized RAG*, *Reality and Realism in Generation*) after pulling `a5bc7c19`. Check `git log origin/main` in protocolized-website for an "Auto: resource enrichment sync" commit touching them, and the live pages. If not, read the daemon journal for `sync_youtube_resources`.
+13. `WEBSITE_PR_TOKEN`: the next auto-PR to be *opened* on the website repo is its first live use (the weekly push only updates #28 while that is open).
 
 **Small / carried**
 12. `pdfs` chunk text is capped at 1,000 chars in metadata (`ingest_pdfs.py`); 6 symposium overview/workshop chunks lack `ts_unix` (could take the event start date); bare-year Substack dates in sources (display only); `onboard_channel.py` still names `claude-sonnet-4-6` (move only with a measurement); `data/cost_log.jsonl` lacks cache read/write tokens (matters only if prompt caching reaches ingest).
 
 ---
+
+## 2026-12-10 19:35 PT – 20:25 PT — Substack sync fixed; three GitHub PATs replaced; failure alerts (session 63)
+
+- **Startup:** vectors 40,683 (+3,551 since session 62); no intro issues; cost $1.49/7d, $59.27 all-time (VM). Laptop fast-forwarded 2,155 commits. All 45 Symposium recordings resolve; captions on the last two not rechecked.
+- **Substack:** its posts API moved from offset to cursor paging. From 10-31 runs silently saw 48 of 140 newsletters (green, and the registry's `last_sync` shrank to 48); from 11-02 every run failed with a 400. `sync_substack.py` now follows `nextCursor`, refuses a listing under 90% of the known count, and fills missing `last_sync` entries from `api_metadata.json` so the 92 lost posts were not re-ingested. Two posts caught up (*Signal Failure*, *Introducing the Blygger Protocol*): +13 vectors, both resource pages live, `/query` answers from the first.
+- **PATs:** all three expired 2026-12-08. VGR regenerated them; scopes probed, saved to `../.env.keys`, installed (VM `gh` login, pibot `PROTOCOLIZED_PUSH_TOKEN`, website `WEBSITE_PR_TOKEN`), new expiry 2027-12-12. The VM's 97 stranded commits are pushed and the daemon pushes on its own again (cycle 2640). `WEBSITE_PR_TOKEN` is unproven until the next auto-PR is opened.
+- **Incident 2026-12-10-01 (Low):** `sed -i` on `../.env.keys` dropped its Dropbox-ignore flag for about 7 s. Restored; whether Dropbox uploaded it is unverified.
+- **Alerts:** new `watchdog.yml` goes red if no `[daemon]` commit lands in 12 h; `vm_health.sh` also checks the Substack and Watchdog runs. GitHub failure emails are the alert channel; email alerts like bdfx's later. Telegram code removed from `worker.js` (it never had credentials); **Worker not redeployed**, behaviour unchanged.
+- **Meeting pages:** "Questions & Disagreements" renders as a list instead of being cut at 400 characters. New pages only; the 5 unpublished pages on the VM were re-rendered.
+- **Verified (old item 13):** the three late-recording pages carry the clean titles.
+- **Decisions (VGR):** meeting transcripts are public, so their content is fine to publish; weekly auto-PRs are picked up routinely.
 
 ## 2026-10-19 18:40 PT – 20:27 PT — Research Group archives (MRG); VM health check + ritual v1.1; late Symposium recordings; planning cleanup (session 62)
 
