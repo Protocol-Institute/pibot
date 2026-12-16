@@ -1459,6 +1459,36 @@
       "count": 1,
       "last_seen": "2026-12-08",
       "is_fallback": false
+    },
+    "https://files.protocolized.io/54-AUSTIN-11-12-for-web.pdf": {
+      "title": "Protocol Pattern Language for Urban Space: Modules 11–12",
+      "url": "https://files.protocolized.io/54-AUSTIN-11-12-for-web.pdf",
+      "source": "pdf",
+      "author": "Drew Austin",
+      "label": "PAPER",
+      "count": 1,
+      "last_seen": "2026-12-16",
+      "is_fallback": false
+    },
+    "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-34": {
+      "title": "Chores as Complex Coordination",
+      "url": "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-34",
+      "source": "symposium",
+      "author": "Daniel Kronovet",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2026-12-16",
+      "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=MnLUqtceQzA": {
+      "title": "Guest Talk with Janine Leger | Zuzalu: A First of Its Kind IRL Pop-up Community",
+      "url": "https://www.youtube.com/watch?v=MnLUqtceQzA",
+      "source": "youtube",
+      "author": "Janine Leger",
+      "label": "TALK",
+      "count": 1,
+      "last_seen": "2026-12-16",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1550,8 +1580,8 @@
       "name": "🎪intelligence-media",
       "display": "#🎪intelligence-media",
       "sig_display": "",
-      "count": 10,
-      "last_seen": "2026-12-08"
+      "count": 11,
+      "last_seen": "2026-12-16"
     },
     "1506119475517325424": {
       "name": "new-nature",
