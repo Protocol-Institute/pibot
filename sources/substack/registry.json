@@ -24,6 +24,13 @@
     "null": "Protocolized"
   },
   "last_sync": {
+    "mind-matter-habit-where-does-memory": {
+      "updated_at": "2026-12-16T14:56:46.758Z",
+      "wordcount": 1820,
+      "postTags": [
+        "sigmem"
+      ]
+    },
     "signal-failure": {
       "updated_at": "2026-11-18T17:30:58.911Z",
       "wordcount": 2174,
@@ -1444,5 +1451,5 @@
       ]
     }
   },
-  "last_sync_timestamp": "2026-12-16T03:31:28Z"
+  "last_sync_timestamp": "2026-12-16T18:42:35Z"
 }

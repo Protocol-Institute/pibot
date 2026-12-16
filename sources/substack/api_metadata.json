@@ -1,5 +1,43 @@
 [
   {
+    "id": 229590865,
+    "slug": "mind-matter-habit-where-does-memory",
+    "title": "Mind, Matter, Habit: Where Does Memory Reside?",
+    "subtitle": "An overview of the Memory Research Group in 2026",
+    "post_date": "2026-12-16T14:56:02.839Z",
+    "updated_at": "2026-12-16T14:56:46.758Z",
+    "type": "newsletter",
+    "wordcount": 1820,
+    "section_id": 333110,
+    "section_name": "Articles",
+    "postTags": [
+      {
+        "id": "531c7445-22d2-4f5a-a55f-28036e9e5fcf",
+        "name": "SIGMEM",
+        "slug": "sigmem"
+      }
+    ],
+    "publishedBylines": [
+      {
+        "id": 111565805,
+        "name": "Kei Kreutler",
+        "handle": "keikreutler",
+        "bio": "My work explores how cultural narratives of technology shape what worlds we can build."
+      },
+      {
+        "id": 309790256,
+        "name": "Protocolized",
+        "handle": "protocolizedmagazine",
+        "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
+      }
+    ],
+    "reaction_count": 5,
+    "restacks": 6,
+    "comment_count": 0,
+    "previous_post_slug": "signal-failure",
+    "next_post_slug": null
+  },
+  {
     "id": 225533143,
     "slug": "signal-failure",
     "title": "Signal Failure",
@@ -29,7 +67,7 @@
     "restacks": 1,
     "comment_count": 0,
     "previous_post_slug": "introducing-the-blygger-protocol",
-    "next_post_slug": null
+    "next_post_slug": "mind-matter-habit-where-does-memory"
   },
   {
     "id": 223956353,
@@ -1894,9 +1932,9 @@
     "publishedBylines": [
       {
         "id": 44967196,
-        "name": "Amita",
+        "name": "Amita Shukla",
         "handle": "amitashukla",
-        "bio": "exploring how humans design, interact with, and imagine complex systems - from products to possible futures. all opinions my own. "
+        "bio": "the arc of the moral universe does not bend towards the best of all possible worlds - but we can push it that way "
       },
       {
         "id": 309790256,
@@ -2529,9 +2567,9 @@
     "publishedBylines": [
       {
         "id": 44967196,
-        "name": "Amita",
+        "name": "Amita Shukla",
         "handle": "amitashukla",
-        "bio": "exploring how humans design, interact with, and imagine complex systems - from products to possible futures. all opinions my own. "
+        "bio": "the arc of the moral universe does not bend towards the best of all possible worlds - but we can push it that way "
       },
       {
         "id": 309790256,
@@ -3311,9 +3349,9 @@
       },
       {
         "id": 44967196,
-        "name": "Amita",
+        "name": "Amita Shukla",
         "handle": "amitashukla",
-        "bio": "exploring how humans design, interact with, and imagine complex systems - from products to possible futures. all opinions my own. "
+        "bio": "the arc of the moral universe does not bend towards the best of all possible worlds - but we can push it that way "
       }
     ],
     "reaction_count": 3,
@@ -6071,9 +6109,9 @@
     "publishedBylines": [
       {
         "id": 44967196,
-        "name": "Amita",
+        "name": "Amita Shukla",
         "handle": "amitashukla",
-        "bio": "exploring how humans design, interact with, and imagine complex systems - from products to possible futures. all opinions my own. "
+        "bio": "the arc of the moral universe does not bend towards the best of all possible worlds - but we can push it that way "
       },
       {
         "id": 309790256,

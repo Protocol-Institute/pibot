@@ -1781,5 +1781,16 @@
       "Aneesh Sathe",
       "Kyle Mathews"
     ]
+  },
+  "mind-matter-habit-where-does-memory": {
+    "summary": "The Memory Research Group explores the question of where memory physically and conceptually resides through interdisciplinary study, challenging the assumption that memory is simply located in the brain. The group's year culminates in a December 17 P2P Demo Day featuring diverse memory-related projects including software tools, translations, artworks, and experiments.",
+    "categories": [
+      "memory-archival",
+      "research-report"
+    ],
+    "primary_author": "Kei Kreutler",
+    "all_authors": [
+      "Kei Kreutler"
+    ]
   }
 }
