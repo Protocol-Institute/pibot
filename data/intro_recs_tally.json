@@ -706,8 +706,8 @@
       "source": "symposium",
       "author": "Rafael Fernández",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 6,
-      "last_seen": "2026-12-10",
+      "count": 7,
+      "last_seen": "2026-12-17",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-73": {
@@ -1276,8 +1276,8 @@
       "source": "sig",
       "author": "rafa_0x",
       "label": "SIGPfB",
-      "count": 1,
-      "last_seen": "2026-11-26",
+      "count": 2,
+      "last_seen": "2026-12-17",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-93": {
@@ -1489,6 +1489,26 @@
       "count": 1,
       "last_seen": "2026-12-16",
       "is_fallback": false
+    },
+    "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-10": {
+      "title": "Entrenching Privacy Through Speech",
+      "url": "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-10",
+      "source": "symposium",
+      "author": "Jesse Katz",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2026-12-17",
+      "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=MZGHfQjnuuo": {
+      "title": "Proliferation of Intelligence: Business and  Hyper Learning Machines.",
+      "url": "https://www.youtube.com/watch?v=MZGHfQjnuuo",
+      "source": "youtube",
+      "author": "Krishnakumar Gurumurthy",
+      "label": "VIDEO",
+      "count": 1,
+      "last_seen": "2026-12-17",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1531,8 +1551,8 @@
       "name": "🚜-protocols-for-business",
       "display": "#🚜-protocols-for-business",
       "sig_display": "SIGPfB",
-      "count": 33,
-      "last_seen": "2026-11-28"
+      "count": 34,
+      "last_seen": "2026-12-17"
     },
     "1508175637020676259": {
       "name": "🦾-distributed-robotics",
