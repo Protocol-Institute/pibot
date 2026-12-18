@@ -86,8 +86,8 @@
       "source": "substack",
       "author": "Kei Kreutler",
       "label": "ESSAY",
-      "count": 25,
-      "last_seen": "2026-12-14",
+      "count": 26,
+      "last_seen": "2026-12-18",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute": {
@@ -216,8 +216,8 @@
       "source": "youtube",
       "author": "Kia",
       "label": "TALK",
-      "count": 4,
-      "last_seen": "2026-12-14",
+      "count": 5,
+      "last_seen": "2026-12-18",
       "is_fallback": false
     },
     "https://files.protocolized.io/The-Fundamentals-of-Protocol-Systems-Angela-Walch.pdf": {
@@ -1509,6 +1509,16 @@
       "count": 1,
       "last_seen": "2026-12-17",
       "is_fallback": false
+    },
+    "https://files.protocolized.io/Weaving-Memory-Spencer-Chang.pdf": {
+      "title": "Weaving Memory",
+      "url": "https://files.protocolized.io/Weaving-Memory-Spencer-Chang.pdf",
+      "source": "pdf",
+      "author": "Spencer Chang",
+      "label": "PAPER",
+      "count": 1,
+      "last_seen": "2026-12-18",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1572,8 +1582,8 @@
       "name": "🕸️-memory-research-group",
       "display": "#🕸️-memory-research-group",
       "sig_display": "MRG",
-      "count": 6,
-      "last_seen": "2026-12-02"
+      "count": 7,
+      "last_seen": "2026-12-18"
     },
     "1082504762433490975": {
       "name": "👋-introductions",
