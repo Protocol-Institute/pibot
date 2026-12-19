@@ -1,5 +1,47 @@
 [
   {
+    "id": 229948293,
+    "slug": "robot-identity-protocols-and-beyond",
+    "title": "Robot Identity Protocols and Beyond",
+    "subtitle": "Physical Intelligence machines need more than VIN-like schemes",
+    "post_date": "2026-12-18T21:01:41.138Z",
+    "updated_at": "2026-12-18T21:04:11.772Z",
+    "type": "newsletter",
+    "wordcount": 4277,
+    "section_id": 333110,
+    "section_name": "Articles",
+    "postTags": [
+      {
+        "id": "05d90f5c-5350-46ca-b48c-d7d7799d6269",
+        "name": "Design",
+        "slug": "design"
+      },
+      {
+        "id": "6a1a9fd6-d0da-4e6b-935e-b5fff27a0ba7",
+        "name": "Technology",
+        "slug": "technology"
+      },
+      {
+        "id": "ffa59462-ae80-4348-b3f0-605d0814bae5",
+        "name": "Business",
+        "slug": "business"
+      }
+    ],
+    "publishedBylines": [
+      {
+        "id": 309790256,
+        "name": "Protocolized",
+        "handle": "protocolizedmagazine",
+        "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
+      }
+    ],
+    "reaction_count": 6,
+    "restacks": 3,
+    "comment_count": 0,
+    "previous_post_slug": "mind-matter-habit-where-does-memory",
+    "next_post_slug": null
+  },
+  {
     "id": 229590865,
     "slug": "mind-matter-habit-where-does-memory",
     "title": "Mind, Matter, Habit: Where Does Memory Reside?",
@@ -31,11 +73,11 @@
         "bio": "Protocolized is a new digital magazine that publishes sci-fi, articles, and thought-provoking essays about the world's (mostly) invisible infrastructure."
       }
     ],
-    "reaction_count": 5,
-    "restacks": 6,
+    "reaction_count": 11,
+    "restacks": 8,
     "comment_count": 0,
     "previous_post_slug": "signal-failure",
-    "next_post_slug": null
+    "next_post_slug": "robot-identity-protocols-and-beyond"
   },
   {
     "id": 225533143,

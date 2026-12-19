@@ -24,6 +24,15 @@
     "null": "Protocolized"
   },
   "last_sync": {
+    "robot-identity-protocols-and-beyond": {
+      "updated_at": "2026-12-18T21:04:11.772Z",
+      "wordcount": 4277,
+      "postTags": [
+        "design",
+        "technology",
+        "business"
+      ]
+    },
     "mind-matter-habit-where-does-memory": {
       "updated_at": "2026-12-16T14:56:46.758Z",
       "wordcount": 1820,
@@ -1451,5 +1460,5 @@
       ]
     }
   },
-  "last_sync_timestamp": "2026-12-18T14:45:49Z"
+  "last_sync_timestamp": "2026-12-19T13:55:00Z"
 }

@@ -1792,5 +1792,17 @@
     "all_authors": [
       "Kei Kreutler"
     ]
+  },
+  "robot-identity-protocols-and-beyond": {
+    "summary": "China's 2026 national robot identification standard (GB/T 48541-2026) establishes a VIN-like scheme for assigning unique identifiers to robots, marking an important step in regulating robotics as a technological domain. However, the automotive-inspired approach may be inadequate for intelligent machines that feature modular hardware, independent software components, upgrades, and distributed intelligence rather than fixed manufacturer-controlled products.",
+    "categories": [
+      "governance",
+      "protocol-theory",
+      "technology-ai"
+    ],
+    "primary_author": "Protocolized",
+    "all_authors": [
+      "Protocolized"
+    ]
   }
 }
