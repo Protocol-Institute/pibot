@@ -12,10 +12,9 @@ ritual baselining, other bots' playbook adoption) live in `Code/devops/status.md
 2. **SIG → Research Groups wording sweep** (user-visible only; plumbing keeps `sig`): Worker persona/UI/status pages/both MCP tool descriptions (~60 strings, incl. `worker.js` corpus-map line still pointing at `/sigs/`), page-generator names, bot copy, new meeting-summary headers. VGR: rename the Discord category; decide on the SIG-bearing acronyms (SIGFPT, SIGPfB, SIGPSY, ProtFiSIG). Same Worker deploy can fix the How It Works link to the old `Protocol-Institute/c3po` repo name.
 
 **Symposium archive**
-4. Ruthvik (*Continuity Infrastructure*) and Yatu & Norm (*A Solar-Relative Time Protocol*) recordings await YouTube captions: re-run `sync_symposium_videos.py` → `archive_symposium.py --website ../website` → protocolized `sync-symposium-archive.py` (Ruthvik's recording takes over the `continuity-infrastructure` slides page), then revise their retrospective stubs.
-5. VGR: withdraw or keep 4 decks gone from the Drive (William George; Kaliya Young *Protocol Weave* and *Architecting the Group Brain*; yakrobot, Anuraj/Rafa). Published copies are kept until then.
+5. VGR: withdraw or keep 7 decks gone from the Drive (William George; Kaliya Young *Protocol Weave* and *Architecting the Group Brain*; yakrobot, Anuraj/Rafa; since 2026-12-21 also Lohse's `TMDTS-Speaker-Notes.pdf`, Thornton's *Protocols are Systems*, Van Epps's Sept 23 deck). Published copies are kept until then.
 6. Fournier's deck still not received (his recording page has no slides). *Making Monsters* has no slides on .org: the combined Nitkey/Benny deck attaches to one talk only (`also_slugs` not kept in the deck state). Deck labels are filename-derived ("Slides AyseD").
-7. Retrospective (`editorial/symposium-2026-retrospective.md`): 10 STUB markers left; check the "Gramsci gap" contest name (captions say "Grahamsky"); quotes are from auto-captions.
+7. Retrospective (`editorial/symposium-2026-retrospective.md`): 8 STUB markers left; check the "Gramsci gap" contest name (captions say "Grahamsky"); quotes are from auto-captions.
 
 **Retrieval and answer path**
 8. **Reranker Phase 3:** pull the query log periodically (`bin/pull_query_log.py --stats`); at ~100-150 real questions run the analysis in `plans/reranker.md`.
@@ -37,6 +36,12 @@ ritual baselining, other bots' playbook adoption) live in `Code/devops/status.md
 12. `pdfs` chunk text is capped at 1,000 chars in metadata (`ingest_pdfs.py`); 6 symposium overview/workshop chunks lack `ts_unix` (could take the event start date); bare-year Substack dates in sources (display only); `onboard_channel.py` still names `claude-sonnet-4-6` (move only with a measurement); `data/cost_log.jsonl` lacks cache read/write tokens (matters only if prompt caching reaches ingest).
 
 ---
+
+## 2026-12-21 14:00 PT — Last two Symposium recordings (from the protocolized-website session)
+
+- **Recordings:** Ruthvik (*Continuity Infrastructure*) and Yatu & Norm (*A Solar-Relative Time Protocol*) now have captions. `sync_symposium_videos.py`: 45/45 resolved, 2 enriched, 5 embedded (the 2 new + Kronovet, Cicero, Madoery re-embedded in place, ids unchanged), 0 waiting. `archive_symposium.py`: 2 transcripts, 1 new resource; run **without** `--website` because the website repo had another session's uncommitted work (3 ahead / 2 behind): its `data/symposium-2026-archive.json` still needs the new page. protocolized `sync-symposium-archive.py`: Ruthvik's slides page upgraded in place, `a-solar-relative-time-protocol` added (protocolized-website `d74cb90`).
+- **Retrospective:** both stubs revised against the recordings; 8 STUB markers left.
+- **Decks gone from the Drive:** 3 more (item 5); published copies kept.
 
 ## 2026-12-10 19:35 PT – 20:25 PT — Substack sync fixed; three GitHub PATs replaced; failure alerts (session 63)
 

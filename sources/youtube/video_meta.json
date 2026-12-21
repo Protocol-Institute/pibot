@@ -1723,7 +1723,7 @@
     "video_id": "KTGfPKpG7R8",
     "title": "Chores as Complex Coordination",
     "url": "https://www.youtube.com/watch?v=KTGfPKpG7R8",
-    "duration_sec": 1868,
+    "duration_sec": 1869,
     "upload_date": "NA",
     "playlist_ids": [
       "PLEt1tjJkFjsQ"
@@ -1943,7 +1943,7 @@
     "video_id": "QHETJ7wHjR8",
     "title": "A Common Protocol for Composable, Modular Organizations",
     "url": "https://www.youtube.com/watch?v=QHETJ7wHjR8",
-    "duration_sec": 1770,
+    "duration_sec": 1771,
     "upload_date": "NA",
     "playlist_ids": [
       "PLEt1tjJkFjsQ"
@@ -2112,7 +2112,7 @@
     "video_id": "S8wrpEpXRrM",
     "title": "Divergent Protocols: A Speculative Protocol for Cultural Convergence Zones",
     "url": "https://www.youtube.com/watch?v=S8wrpEpXRrM",
-    "duration_sec": 2000,
+    "duration_sec": 2001,
     "upload_date": "NA",
     "playlist_ids": [
       "PLEt1tjJkFjsQ"
@@ -2263,7 +2263,7 @@
       "PLEt1tjJkFjsQ"
     ],
     "series": "symposium-2026",
-    "has_captions": false,
+    "has_captions": true,
     "youtube_title": "Special Session - Ruthvik - Continuity Infrastructure",
     "programme": {
       "slug": "tools-for-recollection-and-understanding",
@@ -2287,7 +2287,7 @@
       "PLEt1tjJkFjsQ"
     ],
     "series": "symposium-2026",
-    "has_captions": false,
+    "has_captions": true,
     "youtube_title": "Special Session - Yatu & Norm - A Solar-Relative Time Protocol",
     "programme": {
       "slug": "talk-paragonday-solar-based-time-and-the-archi",
