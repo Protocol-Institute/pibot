@@ -1316,8 +1316,8 @@
       "source": "bibliography",
       "author": "Julian Frommel",
       "label": "REFERENCE",
-      "count": 1,
-      "last_seen": "2026-11-30",
+      "count": 2,
+      "last_seen": "2026-12-22",
       "is_fallback": false
     },
     "https://www.youtube.com/watch?v=lQrETS1JnAw": {
@@ -1539,6 +1539,26 @@
       "count": 1,
       "last_seen": "2026-12-21",
       "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=K6tmMjKkU_Y&t=404s": {
+      "title": "Protocoling HCI: Hardening Interaction into Infrastructure",
+      "url": "https://www.youtube.com/watch?v=K6tmMjKkU_Y&t=404s",
+      "source": "symposium",
+      "author": "Botao Amber Hu",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2026-12-22",
+      "is_fallback": false
+    },
+    "https://protocol-institute.org/research-groups/drg/2026-07-23-drg-04-a2a-protocol-integration-for-robotics": {
+      "title": "DRG#04 - A2A Protocol Integration for Robotics",
+      "url": "https://protocol-institute.org/research-groups/drg/2026-07-23-drg-04-a2a-protocol-integration-for-robotics",
+      "source": "sig",
+      "author": "anurajenp",
+      "label": "DRG",
+      "count": 1,
+      "last_seen": "2026-12-22",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1581,8 +1601,8 @@
       "name": "🚜-protocols-for-business",
       "display": "#🚜-protocols-for-business",
       "sig_display": "SIGPfB",
-      "count": 34,
-      "last_seen": "2026-12-17"
+      "count": 35,
+      "last_seen": "2026-12-22"
     },
     "1508175637020676259": {
       "name": "🦾-distributed-robotics",
