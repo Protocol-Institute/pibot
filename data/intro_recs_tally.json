@@ -316,8 +316,8 @@
       "source": "pdf",
       "author": "Drew Austin",
       "label": "PAPER",
-      "count": 2,
-      "last_seen": "2026-11-03",
+      "count": 3,
+      "last_seen": "2026-12-26",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/noise-ordinance": {
@@ -1559,6 +1559,36 @@
       "count": 1,
       "last_seen": "2026-12-22",
       "is_fallback": false
+    },
+    "https://files.protocolized.io/54-AUSTIN-00-2023-12-13.pdf": {
+      "title": "Protocol Pattern Language for Urban Space: Introduction",
+      "url": "https://files.protocolized.io/54-AUSTIN-00-2023-12-13.pdf",
+      "source": "pdf",
+      "author": "Drew Austin",
+      "label": "PAPER",
+      "count": 1,
+      "last_seen": "2026-12-26",
+      "is_fallback": false
+    },
+    "https://protocolized.summerofprotocols.com/p/the-double-key": {
+      "title": "The Double-key",
+      "url": "https://protocolized.summerofprotocols.com/p/the-double-key",
+      "source": "substack",
+      "author": "James Langdon",
+      "label": "ESSAY",
+      "count": 1,
+      "last_seen": "2026-12-26",
+      "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=xGt2HCBS-fE": {
+      "title": "Salon III: Shoreline Adaptations to Urban Flooding - 2024 Protocol Symposium",
+      "url": "https://www.youtube.com/watch?v=xGt2HCBS-fE",
+      "source": "youtube",
+      "author": "Celeste LeCompte",
+      "label": "VIDEO",
+      "count": 1,
+      "last_seen": "2026-12-26",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1580,8 +1610,8 @@
       "name": "🔍-protocol-watch",
       "display": "#🔍-protocol-watch",
       "sig_display": "",
-      "count": 3,
-      "last_seen": "2026-10-27"
+      "count": 4,
+      "last_seen": "2026-12-26"
     },
     "1106572787042238504": {
       "name": "👾-protocol-fiction",
