@@ -1076,8 +1076,8 @@
       "source": "bibliography",
       "author": "Sasha Shilina",
       "label": "REFERENCE",
-      "count": 1,
-      "last_seen": "2026-11-12",
+      "count": 2,
+      "last_seen": "2026-12-28",
       "is_fallback": false
     },
     "https://www.youtube.com/watch?v=QZwciILmsx8": {
@@ -1589,6 +1589,26 @@
       "count": 1,
       "last_seen": "2026-12-26",
       "is_fallback": false
+    },
+    "madelyncapozzi.com/projects/value_collective": {
+      "title": "Co-designing public value: Collective ownership of outcomes in the public sphere",
+      "url": "madelyncapozzi.com/projects/value_collective",
+      "source": "bibliography",
+      "author": "Jez Bebbington",
+      "label": "REFERENCE",
+      "count": 1,
+      "last_seen": "2026-12-28",
+      "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=ho4NCm4FFiQ": {
+      "title": "Book as Protocol Stack: Building a protocolized book-production factory",
+      "url": "https://www.youtube.com/watch?v=ho4NCm4FFiQ",
+      "source": "youtube",
+      "author": "Jenna Dixon",
+      "label": "VIDEO",
+      "count": 1,
+      "last_seen": "2026-12-28",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1631,8 +1651,8 @@
       "name": "🚜-protocols-for-business",
       "display": "#🚜-protocols-for-business",
       "sig_display": "SIGPfB",
-      "count": 35,
-      "last_seen": "2026-12-22"
+      "count": 36,
+      "last_seen": "2026-12-28"
     },
     "1508175637020676259": {
       "name": "🦾-distributed-robotics",
