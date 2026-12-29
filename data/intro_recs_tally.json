@@ -86,8 +86,8 @@
       "source": "substack",
       "author": "Kei Kreutler",
       "label": "ESSAY",
-      "count": 26,
-      "last_seen": "2026-12-18",
+      "count": 27,
+      "last_seen": "2026-12-29",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute": {
@@ -96,8 +96,8 @@
       "source": "substack",
       "author": "Timber Stinson-Schroff",
       "label": "ESSAY",
-      "count": 22,
-      "last_seen": "2026-11-29",
+      "count": 23,
+      "last_seen": "2026-12-29",
       "is_fallback": false
     },
     "https://files.protocolized.io/FERNANDEZ-Flow-speculative-brochure.pdf": {
@@ -1609,6 +1609,16 @@
       "count": 1,
       "last_seen": "2026-12-28",
       "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=PW3nOUwIRpY": {
+      "title": "Guest Talk with Varun Srinivasan | Technology & Architecture",
+      "url": "https://www.youtube.com/watch?v=PW3nOUwIRpY",
+      "source": "youtube",
+      "author": "Varun Srinivasan",
+      "label": "VIDEO",
+      "count": 1,
+      "last_seen": "2026-12-29",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1700,8 +1710,8 @@
       "name": "🎪intelligence-media",
       "display": "#🎪intelligence-media",
       "sig_display": "",
-      "count": 11,
-      "last_seen": "2026-12-16"
+      "count": 12,
+      "last_seen": "2026-12-29"
     },
     "1506119475517325424": {
       "name": "new-nature",
