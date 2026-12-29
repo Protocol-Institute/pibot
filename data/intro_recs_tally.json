@@ -86,7 +86,7 @@
       "source": "substack",
       "author": "Kei Kreutler",
       "label": "ESSAY",
-      "count": 27,
+      "count": 28,
       "last_seen": "2026-12-29",
       "is_fallback": false
     },
@@ -96,7 +96,7 @@
       "source": "substack",
       "author": "Timber Stinson-Schroff",
       "label": "ESSAY",
-      "count": 23,
+      "count": 24,
       "last_seen": "2026-12-29",
       "is_fallback": false
     },
@@ -216,8 +216,8 @@
       "source": "youtube",
       "author": "Kia",
       "label": "TALK",
-      "count": 5,
-      "last_seen": "2026-12-18",
+      "count": 6,
+      "last_seen": "2026-12-29",
       "is_fallback": false
     },
     "https://files.protocolized.io/The-Fundamentals-of-Protocol-Systems-Angela-Walch.pdf": {
@@ -1675,8 +1675,8 @@
       "name": "🤔-idle-protocol-musings",
       "display": "#🤔-idle-protocol-musings",
       "sig_display": "",
-      "count": 5,
-      "last_seen": "2026-11-30"
+      "count": 6,
+      "last_seen": "2026-12-29"
     },
     "1379992696114122832": {
       "name": "🕸️-memory-research-group",
