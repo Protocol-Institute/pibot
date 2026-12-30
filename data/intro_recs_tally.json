@@ -236,8 +236,8 @@
       "source": "substack",
       "author": "Jason Collins",
       "label": "ESSAY",
-      "count": 2,
-      "last_seen": "2026-11-23",
+      "count": 3,
+      "last_seen": "2026-12-30",
       "is_fallback": false
     },
     "https://files.protocolized.io/Artificial-Memory-and-Orienting-Infinity-Kei-Kreutler.pdf": {
@@ -686,8 +686,8 @@
       "source": "symposium",
       "author": "Jose Leal",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 3,
-      "last_seen": "2026-11-12",
+      "count": 4,
+      "last_seen": "2026-12-30",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/a-government-guide-to-open-protocols": {
@@ -1266,8 +1266,8 @@
       "source": "symposium",
       "author": "Daniel Kronovet",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 1,
-      "last_seen": "2026-11-23",
+      "count": 2,
+      "last_seen": "2026-12-30",
       "is_fallback": false
     },
     "https://protocol-institute.org/research-groups/sigpfb/2026-09-07-community-scale-ai-protocols-infrastructure-and-local-s": {
@@ -1640,8 +1640,8 @@
       "name": "🔍-protocol-watch",
       "display": "#🔍-protocol-watch",
       "sig_display": "",
-      "count": 4,
-      "last_seen": "2026-12-26"
+      "count": 5,
+      "last_seen": "2026-12-30"
     },
     "1106572787042238504": {
       "name": "👾-protocol-fiction",
