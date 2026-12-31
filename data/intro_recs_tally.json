@@ -86,8 +86,8 @@
       "source": "substack",
       "author": "Kei Kreutler",
       "label": "ESSAY",
-      "count": 28,
-      "last_seen": "2026-12-29",
+      "count": 29,
+      "last_seen": "2026-12-31",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/introducing-the-protocol-institute": {
@@ -96,8 +96,8 @@
       "source": "substack",
       "author": "Timber Stinson-Schroff",
       "label": "ESSAY",
-      "count": 24,
-      "last_seen": "2026-12-29",
+      "count": 25,
+      "last_seen": "2026-12-31",
       "is_fallback": false
     },
     "https://files.protocolized.io/FERNANDEZ-Flow-speculative-brochure.pdf": {
@@ -1176,8 +1176,8 @@
       "source": "bibliography",
       "author": "Compcon",
       "label": "REFERENCE",
-      "count": 2,
-      "last_seen": "2026-11-21",
+      "count": 3,
+      "last_seen": "2026-12-31",
       "is_fallback": false
     },
     "https://www.youtube.com/watch?v=RQZGImdwpYQ": {
@@ -1789,6 +1789,13 @@
       "sig_display": "",
       "count": 1,
       "last_seen": "2026-12-21"
+    },
+    "1082500625478201405": {
+      "name": "rules",
+      "display": "#rules",
+      "sig_display": "",
+      "count": 1,
+      "last_seen": "2026-12-31"
     }
   }
 }
