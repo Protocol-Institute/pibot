@@ -176,8 +176,8 @@
       "source": "substack",
       "author": "Spencer Nitkey",
       "label": "PROTOCOLIZED",
-      "count": 5,
-      "last_seen": "2026-09-27",
+      "count": 6,
+      "last_seen": "2027-01-01",
       "is_fallback": false
     },
     "https://protocolized.summerofprotocols.com/p/fault-tolerance": {
@@ -666,8 +666,8 @@
       "source": "symposium",
       "author": "Nathan Schneider",
       "label": "PROTOCOL SYMPOSIUM 2026",
-      "count": 7,
-      "last_seen": "2026-12-01",
+      "count": 8,
+      "last_seen": "2027-01-01",
       "is_fallback": false
     },
     "https://protocol-institute.org/events/protocol-symposium-2026/talks#p-86": {
@@ -1619,6 +1619,16 @@
       "count": 1,
       "last_seen": "2026-12-29",
       "is_fallback": false
+    },
+    "https://www.youtube.com/watch?v=K6tmMjKkU_Y&t=1244s": {
+      "title": "Protocoling HCI: Hardening Interaction into Infrastructure",
+      "url": "https://www.youtube.com/watch?v=K6tmMjKkU_Y&t=1244s",
+      "source": "symposium",
+      "author": "Botao Amber Hu",
+      "label": "PROTOCOL SYMPOSIUM 2026",
+      "count": 1,
+      "last_seen": "2027-01-01",
+      "is_fallback": false
     }
   },
   "channels": {
@@ -1640,8 +1650,8 @@
       "name": "🔍-protocol-watch",
       "display": "#🔍-protocol-watch",
       "sig_display": "",
-      "count": 5,
-      "last_seen": "2026-12-30"
+      "count": 6,
+      "last_seen": "2027-01-01"
     },
     "1106572787042238504": {
       "name": "👾-protocol-fiction",
